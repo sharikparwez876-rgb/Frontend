@@ -91,7 +91,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "https://backend-lovat-nine-88.vercel.app/api/ask",
+        "https://backend-lovat-nine-88.vercel.app",
         {
           method: "POST",
           headers: {
